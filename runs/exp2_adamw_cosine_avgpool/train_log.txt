@@ -1,0 +1,5 @@
+=== Experiment: exp2_adamw_cosine_avgpool (2026-12-14T22:08:51) ===
+Config: {"name": "exp2_adamw_cosine_avgpool", "architecture": "efficientnet_b3", "global_pool": "avg", "dense_units": 256, "dropout_rate": 0.3, "drop_path_rate": 0.0, "img_size": [224, 224], "batch_size": 32, "epochs": 20, "optimizer": "adamw", "backbone_lr": 0.0001, "head_lr": 0.001, "weight_decay": 0.01, "scheduler": "cosine", "pad_to_square": true, "normalize": true, "augment": false, "label_smoothing": 0.0, "use_class_weights": false, "freeze_backbone_epochs": 1, "use_amp": true, "early_stopping_patience": 5, "num_workers": 0, "seed": 42}
+
+Epoch 01/20 (460.9s) | train_loss=3.5923 train_acc=0.1701 | val_loss=nan val_acc=0.2726 val_f1=0.1614 val_top5=0.5527
+Epoch 02/20 (453.0s) | train_loss=2.0307 train_acc=0.4702 | val_loss=1.2824 val_acc=0.6600 val_f1=0.5543 val_top5=0.8710

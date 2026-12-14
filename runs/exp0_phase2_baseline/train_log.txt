@@ -1,0 +1,20 @@
+=== Experiment: exp0_phase2_baseline (2026-12-14T17:55:55) ===
+Config: {"name": "exp0_phase2_baseline", "architecture": "efficientnet_b3", "global_pool": "max", "dense_units": 256, "dropout_rate": 0.3, "drop_path_rate": 0.0, "img_size": [224, 224], "batch_size": 16, "epochs": 20, "optimizer": "adamax", "backbone_lr": 0.001, "head_lr": 0.001, "weight_decay": 0.0, "scheduler": "none", "pad_to_square": false, "normalize": false, "augment": false, "label_smoothing": 0.0, "use_class_weights": false, "freeze_backbone_epochs": 0, "use_amp": false, "early_stopping_patience": 5, "num_workers": 0, "seed": 42}
+
+Epoch 01/20 (470.4s) | train_loss=3.0389 train_acc=0.3090 | val_loss=1.5471 val_acc=0.6049 val_f1=0.3759 val_top5=0.8225
+Epoch 02/20 (424.6s) | train_loss=1.3621 train_acc=0.6486 | val_loss=1.0106 val_acc=0.7348 val_f1=0.5859 val_top5=0.8987
+Epoch 03/20 (429.9s) | train_loss=0.7774 train_acc=0.7876 | val_loss=0.8241 val_acc=0.7928 val_f1=0.6804 val_top5=0.9253
+Epoch 04/20 (437.7s) | train_loss=0.5043 train_acc=0.8560 | val_loss=0.8101 val_acc=0.8040 val_f1=0.7145 val_top5=0.9284
+Epoch 05/20 (423.2s) | train_loss=0.3358 train_acc=0.9020 | val_loss=0.7789 val_acc=0.8203 val_f1=0.7382 val_top5=0.9324
+Epoch 06/20 (421.8s) | train_loss=0.2366 train_acc=0.9304 | val_loss=0.8425 val_acc=0.8169 val_f1=0.7445 val_top5=0.9321
+Epoch 07/20 (435.8s) | train_loss=0.1863 train_acc=0.9447 | val_loss=0.9055 val_acc=0.8179 val_f1=0.7490 val_top5=0.9329
+Epoch 08/20 (423.6s) | train_loss=0.1414 train_acc=0.9584 | val_loss=0.8704 val_acc=0.8270 val_f1=0.7684 val_top5=0.9317
+Epoch 09/20 (425.8s) | train_loss=0.1158 train_acc=0.9653 | val_loss=0.8755 val_acc=0.8309 val_f1=0.7702 val_top5=0.9381
+Epoch 10/20 (437.8s) | train_loss=0.0986 train_acc=0.9707 | val_loss=0.8841 val_acc=0.8319 val_f1=0.7695 val_top5=0.9387
+Epoch 11/20 (429.2s) | train_loss=0.0845 train_acc=0.9745 | val_loss=0.9704 val_acc=0.8364 val_f1=0.7792 val_top5=0.9375
+Epoch 12/20 (429.2s) | train_loss=0.0731 train_acc=0.9796 | val_loss=1.0079 val_acc=0.8291 val_f1=0.7719 val_top5=0.9351
+Epoch 13/20 (428.2s) | train_loss=0.0672 train_acc=0.9807 | val_loss=0.9894 val_acc=0.8288 val_f1=0.7722 val_top5=0.9374
+Epoch 14/20 (424.0s) | train_loss=0.0670 train_acc=0.9807 | val_loss=0.9795 val_acc=0.8306 val_f1=0.7747 val_top5=0.9353
+Epoch 15/20 (432.8s) | train_loss=0.0602 train_acc=0.9822 | val_loss=1.0474 val_acc=0.8294 val_f1=0.7742 val_top5=0.9369
+Epoch 16/20 (426.8s) | train_loss=0.0588 train_acc=0.9829 | val_loss=0.9580 val_acc=0.8348 val_f1=0.7758 val_top5=0.9350
+Early stopping triggered at epoch 16.
