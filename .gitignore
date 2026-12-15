@@ -5,3 +5,4 @@ dataset/
 sanity_check_logs.txt
 
 military_aircraft_classification.pth
+runs/exp5_convnext_small/best_model.pth

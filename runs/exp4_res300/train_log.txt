@@ -1,0 +1,29 @@
+=== Experiment: exp4_res300 (2026-12-15T00:43:37) ===
+Hardware: NVIDIA GeForce RTX 2070 SUPER | amp_dtype=torch.float16 | workers=6 | effective_bs=32
+Config: {"name": "exp4_res300", "architecture": "efficientnet_b3", "global_pool": "avg", "dense_units": 256, "dropout_rate": 0.3, "drop_path_rate": 0.2, "img_size": [300, 300], "batch_size": 16, "grad_accum_steps": 2, "epochs": 25, "optimizer": "adamw", "backbone_lr": 0.0002, "head_lr": 0.001, "weight_decay": 0.01, "scheduler": "cosine", "pad_to_square": false, "normalize": true, "augment": true, "label_smoothing": 0.1, "use_class_weights": false, "freeze_backbone_epochs": 1, "use_amp": true, "early_stopping_patience": 5, "num_workers": 6, "seed": 42}
+
+Epoch 01/25 (214.0s | data_wait=60.9s | 178 img/s) | train_loss=3.4172 train_acc=0.2578 | val_loss=2.8520 val_acc=0.3984 val_f1=0.2745 val_top5=0.6914
+Epoch 02/25 (274.5s | data_wait=0.8s | 138 img/s) | train_loss=2.4128 train_acc=0.5335 | val_loss=1.7368 val_acc=0.7394 val_f1=0.6258 val_top5=0.9169
+Epoch 03/25 (261.3s | data_wait=0.7s | 145 img/s) | train_loss=1.7299 train_acc=0.7525 | val_loss=1.4917 val_acc=0.8262 val_f1=0.7484 val_top5=0.9457
+Epoch 04/25 (260.3s | data_wait=0.8s | 146 img/s) | train_loss=1.4573 train_acc=0.8410 | val_loss=1.3583 val_acc=0.8634 val_f1=0.8012 val_top5=0.9629
+Epoch 05/25 (261.0s | data_wait=0.7s | 146 img/s) | train_loss=1.3091 train_acc=0.8886 | val_loss=1.3129 val_acc=0.8743 val_f1=0.8114 val_top5=0.9657
+Epoch 06/25 (260.6s | data_wait=0.8s | 146 img/s) | train_loss=1.2078 train_acc=0.9204 | val_loss=1.2728 val_acc=0.8837 val_f1=0.8354 val_top5=0.9669
+Epoch 07/25 (265.7s | data_wait=2.6s | 143 img/s) | train_loss=1.1427 train_acc=0.9400 | val_loss=1.2504 val_acc=0.8898 val_f1=0.8506 val_top5=0.9670
+Epoch 08/25 (260.1s | data_wait=0.8s | 146 img/s) | train_loss=1.0852 train_acc=0.9572 | val_loss=1.2316 val_acc=0.9002 val_f1=0.8627 val_top5=0.9688
+Epoch 09/25 (259.4s | data_wait=0.8s | 146 img/s) | train_loss=1.0475 train_acc=0.9672 | val_loss=1.2061 val_acc=0.9008 val_f1=0.8688 val_top5=0.9696
+Epoch 10/25 (260.6s | data_wait=0.8s | 146 img/s) | train_loss=1.0139 train_acc=0.9756 | val_loss=1.1922 val_acc=0.9038 val_f1=0.8718 val_top5=0.9693
+Epoch 11/25 (259.7s | data_wait=0.8s | 146 img/s) | train_loss=0.9874 train_acc=0.9817 | val_loss=1.1723 val_acc=0.9068 val_f1=0.8786 val_top5=0.9715
+Epoch 12/25 (259.4s | data_wait=0.7s | 146 img/s) | train_loss=0.9628 train_acc=0.9874 | val_loss=1.1624 val_acc=0.9107 val_f1=0.8856 val_top5=0.9708
+Epoch 13/25 (260.1s | data_wait=0.8s | 146 img/s) | train_loss=0.9461 train_acc=0.9897 | val_loss=1.1410 val_acc=0.9154 val_f1=0.8933 val_top5=0.9727
+Epoch 14/25 (259.3s | data_wait=0.8s | 147 img/s) | train_loss=0.9322 train_acc=0.9920 | val_loss=1.1377 val_acc=0.9139 val_f1=0.8883 val_top5=0.9729
+Epoch 15/25 (259.4s | data_wait=0.8s | 146 img/s) | train_loss=0.9195 train_acc=0.9932 | val_loss=1.1260 val_acc=0.9172 val_f1=0.8969 val_top5=0.9745
+Epoch 16/25 (259.6s | data_wait=0.7s | 146 img/s) | train_loss=0.9070 train_acc=0.9946 | val_loss=1.1115 val_acc=0.9207 val_f1=0.8954 val_top5=0.9743
+Epoch 17/25 (259.4s | data_wait=0.8s | 147 img/s) | train_loss=0.8974 train_acc=0.9957 | val_loss=1.1118 val_acc=0.9199 val_f1=0.8961 val_top5=0.9743
+Epoch 18/25 (259.8s | data_wait=0.8s | 146 img/s) | train_loss=0.8904 train_acc=0.9968 | val_loss=1.1003 val_acc=0.9241 val_f1=0.9014 val_top5=0.9752
+Epoch 19/25 (260.4s | data_wait=0.8s | 146 img/s) | train_loss=0.8835 train_acc=0.9969 | val_loss=1.1010 val_acc=0.9224 val_f1=0.8983 val_top5=0.9754
+Epoch 20/25 (259.8s | data_wait=0.8s | 146 img/s) | train_loss=0.8789 train_acc=0.9978 | val_loss=1.0997 val_acc=0.9241 val_f1=0.9013 val_top5=0.9766
+Epoch 21/25 (259.6s | data_wait=0.8s | 146 img/s) | train_loss=0.8738 train_acc=0.9981 | val_loss=1.0979 val_acc=0.9266 val_f1=0.9034 val_top5=0.9754
+Epoch 22/25 (260.4s | data_wait=0.8s | 146 img/s) | train_loss=0.8718 train_acc=0.9978 | val_loss=1.0918 val_acc=0.9275 val_f1=0.9031 val_top5=0.9766
+Epoch 23/25 (259.4s | data_wait=0.8s | 146 img/s) | train_loss=0.8703 train_acc=0.9980 | val_loss=1.0930 val_acc=0.9257 val_f1=0.9027 val_top5=0.9772
+Epoch 24/25 (260.0s | data_wait=0.7s | 146 img/s) | train_loss=0.8670 train_acc=0.9989 | val_loss=1.0905 val_acc=0.9259 val_f1=0.9020 val_top5=0.9767
+Epoch 25/25 (259.8s | data_wait=0.8s | 146 img/s) | train_loss=0.8679 train_acc=0.9984 | val_loss=1.0886 val_acc=0.9274 val_f1=0.9045 val_top5=0.9769
